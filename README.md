@@ -51,9 +51,6 @@ tile_perimeter = square.perimeter(8) # 32
 #### Запуск тестов:
 
 ```bash
-# Запуск всех тестов
-python -m unittest discover -v
-
 # Запуск тестов для конкретного модуля
 python -m unittest test_rectangle.py -v
 python -m unittest test_triangle.py -v
