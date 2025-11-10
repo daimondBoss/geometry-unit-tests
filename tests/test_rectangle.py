@@ -1,6 +1,10 @@
 import unittest
-import rectangle
+import sys
+import os
 
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', 'base'))
+
+import rectangle
 
 class TestRectangle(unittest.TestCase):
     """

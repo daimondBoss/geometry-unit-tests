@@ -1,7 +1,12 @@
 import unittest
 import math
-import circle
 
+import sys
+import os
+
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', 'base'))
+
+import circle
 class TestCircle(unittest.TestCase):
     """
     Тесты для модуля circle.py
@@ -19,7 +24,6 @@ class TestCircle(unittest.TestCase):
     
     def test_area_negative(self):
         """Тест площади круга с отрицательным радиусом"""
-        # Ожидаем корректное математическое поведение
         self.assertAlmostEqual(circle.area(-5), math.pi * 25)
     
     def test_perimeter_normal(self):
@@ -34,7 +38,6 @@ class TestCircle(unittest.TestCase):
     
     def test_perimeter_negative(self):
         """Тест периметра окружности с отрицательным радиусом"""
-        # Ожидаем корректное математическое поведение
         self.assertAlmostEqual(circle.perimeter(-5), 2 * math.pi * -5)
 
 if __name__ == '__main__':
