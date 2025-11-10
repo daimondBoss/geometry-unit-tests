@@ -59,8 +59,7 @@ python -m unittest test_rectangle.py -v
 python -m unittest test_triangle.py -v
 python -m unittest test_circle.py -v
 python -m unittest test_square.py -v
-
-
+```
 
 ## История изменений
 
@@ -68,5 +67,12 @@ python -m unittest test_square.py -v
 
 c43b580 Added new file circle.py
 
+98d9c16 (HEAD -> main, origin/main) FIXED correct imports in test files to resolve module loading
+
+bd0cc86 Add testing instructions and project documentation
+
+e383937 Add unit tests for all geometry modules
+
+bceafa9 Add basic geometry functions
 
 
